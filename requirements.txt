@@ -1,0 +1,8 @@
+youtube-transcript-api
+langchain-text-splitters
+langchain-google-genai
+langchain-community
+langchain-core
+langchain-huggingface
+faiss-cpu
+sentence-transformers
